@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Val ❤️ Elli</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+text-align:center;
+background:#ffe6f0;
+padding:40px;
+overflow-x:hidden;
+}
+
+/* 💘 corazones flotando */
+body::before{
+content:"💖 💗 💘 💕 💞";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+font-size:40px;
+opacity:0.15;
+animation:floatHearts 25s linear infinite;
+pointer-events:none;
+}
+
+@keyframes floatHearts{
+from{transform:translateY(100vh);}
+to{transform:translateY(-100vh);}
+}
+
+.container{
+background:white;
+padding:20px;
+border-radius:20px;
+max-width:500px;
+margin:auto;
+box-shadow:0 0 20px rgba(0,0,0,0.1);
+}
+
+img{
+max-width:100%;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+button{
+padding:12px 22px;
+margin:10px;
+border:none;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+min-width:120px;
+}
+
+.yes{background:#ff4da6;color:white;}
+.no{background:#ccc;}
+
+.letter{
+margin-top:20px;
+text-align:left;
+background:#fff0f6;
+padding:18px;
+border-radius:15px;
+white-space:pre-line;
+line-height:1.5;
+animation:fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.reader{
+width:120px;
+display:none;
+margin:auto;
+animation:bounce 1s infinite alternate;
+}
+
+@keyframes bounce{
+from{transform:translateY(0);}
+to{transform:translateY(-12px);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img id="gif"
+src="https://media1.tenor.com/m/JOGaapvwICUAAAAC/sylveon-umbreon.gif">
+
+<h2 id="text">
+hey… wait a second 🥺<br>
+i’ve been wanting to ask you something…<br>
+but i’m kinda nervous 😭
+</h2>
+
+<div id="buttons">
+<button class="yes" onclick="yes()">yes 😌</button>
+<button class="no" onclick="no()">no 😶</button>
+</div>
+
+<img id="reader" class="reader"
+src="https://i.pinimg.com/originals/f6/38/0a/f6380a894311292381521264bd8a9c22.gif">
+
+<div id="letter" class="letter" style="display:none;">
+My precious pookie,
+
+Sometimes I find myself thinking about how incredible it is that you exist and how lucky I'm to have you, even with all the miles between us. You have no idea how much I love you and how much I miss you in the simplest moments of the day; when something makes me laugh and I wish I could tell you instantly, when I hear a song I know you would like or when I simply wish I could hug you without having to look at a screen.
+
+I wish I could spend more time with you idk see you up close, listen to you without interruptions, walk together without any rush. Because every moment with you even from a distance, feels special and always leaves me wanting more.
+
+You are, without a doubt the coolest and most interesting bottomcita I have ever met. I love it when you tell me about your hobbies, or when you show me your cards or new toys, when you get excited explaining the things you are passionate about because that is where I see how incredibly intelligent you are.
+
+I want you to know that even if many things are against us right now I still dream about the day I can be with you.
+
+Thank you for existing, for choosing me.
+
+With all my love,
+Your Val
+</div>
+
+</div>
+
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/Z3LLN0s0xMg?autoplay=1&loop=1&playlist=Z3LLN0s0xMg"
+allow="autoplay">
+</iframe>
+
+<script>
+
+let noCount=0;
+
+function no(){
+
+noCount++;
+
+if(noCount==1){
+gif.src="https://media1.tenor.com/m/vgIJ4uFx7dMAAAAC/piplup-pokemon.gif";
+text.innerHTML="wait… did you really just press no? 😭";
+}
+
+else if(noCount==2){
+gif.src="https://i.pinimg.com/originals/7a/7b/ce/7a7bcef4dec0942ac341fae95d608143.gif";
+text.innerHTML="okay okay… maybe your finger slipped 😌";
+}
+
+else{
+gif.src="https://media1.tenor.com/m/N0zIC0jDwBgAAAAC/pokemon-misty.gif";
+text.innerHTML="this is your LAST chance 🥺💀";
+}
+}
+
+function yes(){
+
+gif.src="https://i.pinimg.com/originals/f6/38/0a/f6380a894311292381521264bd8a9c22.gif";
+text.innerHTML="I KNEW IT 😭💘";
+buttons.style.display="none";
+
+setTimeout(()=>{
+
+gif.src="https://i.pinimg.com/originals/d5/cf/f5/d5cff5ce9c815361eb680f062ae2a84d.gif";
+letter.style.display="block";
+reader.style.display="block";
+
+},3500);
+}
+
+</script>
+
+</body>
+</html>
+
